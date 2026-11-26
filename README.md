@@ -1,12 +1,10 @@
 # 📚 Library Management System – MongoDB
 
-A Library Management System developed using **Node.js and MongoDB** to manage library members and book borrowing and returning activities.
-
-This project provides a simple interface to manage library operations efficiently.
+A simple Library Management System developed using **Node.js and MongoDB** to manage library members and book borrowing and returning activities.
 
 ## ✨ Features
 
-- 📊 Dashboard to view the library system
+- 📊 Dashboard to view library information
 - 👤 Add new library members
 - ✅ Member registration confirmation
 - 🔍 Select existing members
@@ -16,36 +14,37 @@ This project provides a simple interface to manage library operations efficientl
 
 ## 🛠️ Technologies Used
 
-- **Node.js** – Backend development
-- **MongoDB** – Database management
-- **JavaScript** – Application functionality
-- **HTML & CSS** – User interface (if used)
+- Node.js
+- MongoDB
+- JavaScript
+- HTML
+- CSS
 
 ## 📸 Application Screenshots
 
 ### 1. Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### 2. Add Member
 
-![Add Member](screenshots/addmember.png)
+![Add Member](addmember.png)
 
 ### 3. Member Added
 
-![Member Added](screenshots/memberadded.png)
+![Member Added](memberadded.png)
 
 ### 4. Select Member
 
-![Select Member](screenshots/selectmember.png)
+![Select Member](selectmember.png)
 
 ### 5. Borrow Book
 
-![Borrow Book](screenshots/borrowbook.png)
+![Borrow Book](borrowbook.png)
 
 ### 6. Return Book
 
-![Return Book](screenshots/returnbook.png)
+![Return Book](returnbook.png)
 
 ## 📂 Project Structure
 
@@ -53,14 +52,12 @@ This project provides a simple interface to manage library operations efficientl
 library-app-mongodb/
 │
 ├── public/
-│
-├── screenshots/
-│   ├── dashboard.png
-│   ├── addmember.png
-│   ├── memberadded.png
-│   ├── selectmember.png
-│   ├── borrowbook.png
-│   └── returnbook.png
+├── dashboard.png
+├── addmember.png
+├── memberadded.png
+├── selectmember.png
+├── borrowbook.png
+├── returnbook.png
 │
 ├── .gitignore
 ├── package.json
@@ -76,53 +73,54 @@ library-app-mongodb/
 
 ### Prerequisites
 
-- Node.js
-- MongoDB
-- Git
+- Node.js installed
+- MongoDB installed or MongoDB Atlas account
+- Git installed
 
-### Step 1: Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/sathmirajayawardhana/library-app-mongodb.git
 ```
 
-### Step 2: Open the Project Folder
+### 2. Open the Project Folder
 
 ```bash
 cd library-app-mongodb
 ```
 
-### Step 3: Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 4: Configure MongoDB
+### 4. Configure MongoDB
 
 Make sure MongoDB is running and configure the database connection according to the project settings.
 
-### Step 5: Run the Application
+### 5. Run the Application
 
-Check the available scripts in `package.json` and use the appropriate command to start the application.
+Check the scripts available in `package.json` and use the correct command to start the application.
 
 ## 🗄️ Database
 
-This project uses **MongoDB** as its database to store and manage library-related information.
+MongoDB is used to store and manage library-related information.
 
 ## 🎯 Project Objective
 
-The main objective of this project is to demonstrate how MongoDB can be integrated with a Node.js application to perform basic library management operations.
+The main objective of this project is to demonstrate the use of MongoDB with Node.js to develop a simple Library Management System.
 
 ## 👨‍💻 Author
 
 **Sathmira Jayawardhana**
 
-- GitHub: [sathmirajayawardhana](https://github.com/sathmirajayawardhana)
-- Repository: [Library App MongoDB](https://github.com/sathmirajayawardhana/library-app-mongodb)
+GitHub: [@sathmirajayawardhana](https://github.com/sathmirajayawardhana)
+
+Project Repository: [Library Management System – MongoDB](https://github.com/sathmirajayawardhana/library-app-mongodb)
 
 ---
 
-⭐ If you find this project useful, feel free to give it a star!
+⭐ If you find this project useful, feel free to give this repository a star!
 
-**Thank you for visiting this repository!**
+**Thank you for visiting my project!**
