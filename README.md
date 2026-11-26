@@ -1,46 +1,128 @@
-# Library Management System
+# 📚 Library Management System – MongoDB
 
-A full-stack library management web app built for the Advanced Database Management Systems module, using **MongoDB**, **Node.js** and **Express**.
+A Library Management System developed using **Node.js and MongoDB** to manage library members and book borrowing and returning activities.
 
-## Features
-- Browse and search books, borrow and return with live availability
-- Add members with validation and duplicate-email protection
-- Live dashboard (total books, available copies, active loans, members)
-- Automatic audit log of every borrow/return
+This project provides a simple interface to manage library operations efficiently.
 
-## MongoDB concepts demonstrated
-| Concept | Implementation |
-|---|---|
-| Schema validation | `$jsonSchema` rules on `books` and `members` |
-| Indexes | Unique indexes on `isbn` and `email`, compound index on `loans` |
-| Transactions (ACID) | Borrow/return update stock and loans atomically |
-| Views | `available_books`, `loan_details` ($lookup joins) |
-| Triggers | Change Streams on `loans` write to `audit_log` |
-| Stored procedure equivalents | Views, reusable JS functions, transactions |
+## ✨ Features
 
-MongoDB has no native triggers or stored procedures, so Change Streams, views and transactions are used as equivalents.
+- 📊 Dashboard to view the library system
+- 👤 Add new library members
+- ✅ Member registration confirmation
+- 🔍 Select existing members
+- 📖 Borrow books
+- 📚 Return borrowed books
+- 🗄️ MongoDB database integration
 
-## Tech stack
-MongoDB (single-node replica set), Node.js, Express, HTML/CSS/JavaScript
+## 🛠️ Technologies Used
 
-## Setup
-1. Install MongoDB Community Server, mongosh and Node.js.
-2. Start MongoDB as a replica set (required for transactions and change streams):
-   ```
-   mongod --replSet rs0 --dbpath C:\data\rs0 --port 27017
-   ```
-3. In mongosh, run `rs.initiate()` once.
-4. Create the database: in mongosh, `load("setup.js")`
-5. Install dependencies: `npm install`
-6. Run the app (two terminals):
-   ```
-   node server.js
-   node trigger.js
-   ```
-7. Open http://localhost:3000
+- **Node.js** – Backend development
+- **MongoDB** – Database management
+- **JavaScript** – Application functionality
+- **HTML & CSS** – User interface (if used)
 
-## Screenshots
-Add screenshots here.
+## 📸 Application Screenshots
 
-## Author
-Sathmira Jayawardhana
+### 1. Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Add Member
+
+![Add Member](screenshots/addmember.png)
+
+### 3. Member Added
+
+![Member Added](screenshots/memberadded.png)
+
+### 4. Select Member
+
+![Select Member](screenshots/selectmember.png)
+
+### 5. Borrow Book
+
+![Borrow Book](screenshots/borrowbook.png)
+
+### 6. Return Book
+
+![Return Book](screenshots/returnbook.png)
+
+## 📂 Project Structure
+
+```text
+library-app-mongodb/
+│
+├── public/
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── addmember.png
+│   ├── memberadded.png
+│   ├── selectmember.png
+│   ├── borrowbook.png
+│   └── returnbook.png
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── procedures.js
+├── server.js
+├── setup.js
+├── trigger.js
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Node.js
+- MongoDB
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/sathmirajayawardhana/library-app-mongodb.git
+```
+
+### Step 2: Open the Project Folder
+
+```bash
+cd library-app-mongodb
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Configure MongoDB
+
+Make sure MongoDB is running and configure the database connection according to the project settings.
+
+### Step 5: Run the Application
+
+Check the available scripts in `package.json` and use the appropriate command to start the application.
+
+## 🗄️ Database
+
+This project uses **MongoDB** as its database to store and manage library-related information.
+
+## 🎯 Project Objective
+
+The main objective of this project is to demonstrate how MongoDB can be integrated with a Node.js application to perform basic library management operations.
+
+## 👨‍💻 Author
+
+**Sathmira Jayawardhana**
+
+- GitHub: [sathmirajayawardhana](https://github.com/sathmirajayawardhana)
+- Repository: [Library App MongoDB](https://github.com/sathmirajayawardhana/library-app-mongodb)
+
+---
+
+⭐ If you find this project useful, feel free to give it a star!
+
+**Thank you for visiting this repository!**
